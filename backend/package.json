@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "ArchFlow NestJS + TypeScript + Prisma + PostgreSQL Backend",
   "private": true,
-  "scripts": {
+  "prisma": { "schema": "backend/prisma/schema.prisma", "config": "backend/prisma/prisma.config.ts" },
+    "scripts": {
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\"",
     "start": "nest start",

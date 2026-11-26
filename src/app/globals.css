@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand-primary: #17365D;
+  --color-brand-primary-hover: #102744;
+  --color-brand-secondary: #476B91;
+  --color-page-bg: #F5F7FA;
+  --color-card-bg: #FFFFFF;
+  --color-text-main: #172033;
+  --color-text-muted: #5A677D;
+  --color-border-subtle: #E2E8F0;
+  --color-status-success: #15803D;
+  --color-status-warning: #D97706;
+  --color-status-error: #DC2626;
+
+  --font-sans: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --radius-card: 12px;
+  --radius-control: 10px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F5F7FA;
+    color: #172033;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #17365D;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom subtle scrollbars for dense engineering tables and drawing panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

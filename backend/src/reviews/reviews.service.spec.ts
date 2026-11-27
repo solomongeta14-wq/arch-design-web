@@ -3,7 +3,7 @@ import { DecisionOutcome } from "@prisma/client";
 import { ReviewsService } from "./reviews.service";
 
 describe("ReviewsService — Separation of Duties & Version Binding", () => {
-  const mockPrisma = {
+  const mockPrisma: any = {
     designSubmission: {
       findUnique: jest.fn(),
       update: jest.fn(),

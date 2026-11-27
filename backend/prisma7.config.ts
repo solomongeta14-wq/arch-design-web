@@ -1,15 +1,11 @@
-import { defineConfig } from '@prisma/prisma7';
+import { PrismaConfig } from "@prisma/prisma7";
 
-export default defineConfig({
+const config: PrismaConfig = {
   datasource: {
-    db: {
-      provider: 'postgresql',
-      url: process.env.DATABASE_URL,
-    },
+    url: process.env.DATABASE_URL,
+    // provider is inferred by Prisma based on the URL scheme
   },
-  generator: {
-    client: {
-      provider: 'prisma-client-js',
-    },
-  },
-});
+};
+
+export default config;
+

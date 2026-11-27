@@ -462,7 +462,16 @@ export default function PublicLandingPage() {
             </div>
           </div>
           <div className="mt-8 border-t border-[#E2E8F0] pt-6 flex flex-col sm:flex-row justify-between gap-2 text-[11px] text-[#5A677D]">
-            <span>Support: support@archflow.io • +1 (415) 555-0199</span>
+            <span>
+              Developer: <strong className="text-[#172033]">Solomon Geta</strong> • Phone:{" "}
+              <a href="tel:0935528932" className="hover:text-[#17365D] hover:underline">
+                0935528932
+              </a>{" "}
+              • Email:{" "}
+              <a href="mailto:solomongeta14@gmail.com" className="hover:text-[#17365D] hover:underline">
+                solomongeta14@gmail.com
+              </a>
+            </span>
             <span>
               Supports professional review workflows; does not replace statutory building permits or legal e-signature requirements.
             </span>

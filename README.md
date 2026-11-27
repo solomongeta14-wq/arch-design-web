@@ -18,3 +18,8 @@ npm run dev
 ```
 
 Open `http://localhost:3000` to view the public landing page, or `http://localhost:3000/dashboard` to explore the interactive demo workspace with the top-bar role switcher.
+
+## Developer
+- **Name**: Solomon Geta
+- **Phone**: 0935528932
+- **Email**: solomongeta14@gmail.com
